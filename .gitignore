@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+.DS_Store
+venv/
+logs/
+wandb/
+embeddings/
+*.index
+*.index.meta.pkl
+*.npz
+*.png
